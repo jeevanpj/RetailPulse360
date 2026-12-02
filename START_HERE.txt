@@ -1,0 +1,18 @@
+RETAILPULSE 360 - QUICK START
+
+Extract this folder to D:\DataScience_Projects\RetailPulse360
+
+Open Anaconda Prompt and run:
+cd /d D:\DataScience_Projects\RetailPulse360
+conda create -n retailpulse python=3.11 -y
+conda activate retailpulse
+pip install -r requirements.txt
+python run_project.py --source sample
+streamlit run app.py
+
+For the real UCI Online Retail data (requires internet):
+python run_project.py --source uci
+
+The included sample CSV is synthetic practice data. Read README.md and
+docs\POWER_BI_GUIDE.md. The project does not include a PBIX file; you will
+build that together in Power BI Desktop.

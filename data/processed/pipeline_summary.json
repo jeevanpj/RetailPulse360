@@ -1,0 +1,11 @@
+{
+  "input_rows": 12000,
+  "clean_rows": 12000,
+  "removed_rows": 0,
+  "customers": 1200,
+  "products": 250,
+  "orders": 4000,
+  "revenue": 4963045.89,
+  "date_min": "2023-01-01 00:00:00",
+  "date_max": "2023-12-31 00:00:00"
+}
